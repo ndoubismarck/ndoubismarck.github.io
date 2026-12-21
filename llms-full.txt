@@ -1,0 +1,203 @@
+# Bismarck Ndou
+
+> Bismarck Ndou is a full-stack developer and AI automation engineer who builds web apps, APIs, mobile and desktop apps, and AI automation.
+
+Website: https://ndoubismarck.github.io/
+Roles: Full-stack developer, AI automation engineer
+
+## Services
+
+### I will fix and deploy your vibe-coded app
+
+I will troubleshoot, fix and deploy Lovable, Replit, Bolt and Base44 apps that broke, and write the documentation.
+
+- Works on apps built with Lovable, Replit, Bolt or Base44
+- Troubleshooting, fixes and deployment
+- Documentation included
+
+Tools: Lovable, Replit, Bolt, Base44
+
+Link: https://www.fiverr.com/ndoubismarck/troubleshoot-fix-and-deploy-your-vibe-coded-lovable-or-replit-app
+
+## Portfolio
+
+### TandTap
+
+NFC and QR cards that open a live page on any phone.
+
+Problem: Churches, schools, shops, events and artists wanted to share a page with one tap or scan, on phones with weak mobile data and no app to install.
+Built: NFC and QR cards that open a live page on any phone, with no app to install; Pages built to load on weak mobile data; An owner view of how each card and page is used; Go and Vue 3 on PostgreSQL, with Kafka
+Stack: Go, Vue 3, Kafka, PostgreSQL
+Role: Founder and developer, Aultrasoft
+Link: https://tandtap.tandeza.com/
+
+### Direct Capture Live (DCL)
+
+Text-to-win contests, polls and sponsor coupons for live events.
+
+Problem: Live events needed a way to turn an audience into a contact list, with contests, polls and sponsor coupons that people join by text.
+Built: Eight contest and poll formats on one engine; Entry by text over SMS and RCS in the US and WhatsApp in Africa; Sponsor coupons and a 30-day follow-up after the event; Go, Vue 3, TypeScript and PostgreSQL
+Stack: Go, Vue 3, TypeScript, PostgreSQL
+Role: Full-stack developer, Evomicrotech LLC
+Link: https://dcl.tandeza.com/
+
+### BotCrib
+
+Automated trading bots for Deriv, with live data and per-bot analytics.
+
+Problem: Traders who run automated bots on Deriv needed one place to run them and watch how each bot is doing, live.
+Built: Run automated trading bots on the Deriv API; Live results while a bot runs; Analytics for each bot: balance, profit and loss, trade count and last-digit charts; Python and FastAPI backend with a Vue 3 interface
+Stack: Python, FastAPI, Vue 3
+Role: Founder and developer, Aultrasoft
+Link: https://botcrib.com
+
+### go-idempotency
+
+Idempotency-Key middleware for Go HTTP APIs.
+
+Problem: A timeout or a double click can make an API charge a customer twice, so HTTP requests need to be safe to retry.
+Built: An open source Go library that makes HTTP requests safe to retry, using an Idempotency-Key header; Middleware for net/http, chi, gorilla/mux, Gin and Echo; Memory, Redis (including Cluster and Sentinel) and PostgreSQL stores; One request runs per key, even across many servers, with zero dependencies in the core
+Stack: Go, Redis, PostgreSQL
+Role: Author
+Link: https://ndoubismarck.github.io/go-idempotency/
+- [GitHub](https://github.com/ndoubismarck/go-idempotency)
+- [pkg.go.dev](https://pkg.go.dev/github.com/ndoubismarck/go-idempotency)
+
+## Resume
+
+Last updated: 2026-12-21
+
+Full-Stack Web, Mobile and Desktop · AI Automation
+
+### Profile
+
+Full-stack developer with 10+ years of building and running production software across web, mobile and desktop. I build backends in Go, Laravel, Node.js and Python, frontends in Vue, React and Next.js, and cross-platform apps in Flutter. I design APIs and event-driven microservices with REST, gRPC and Kafka, and ship them on Docker, Kubernetes and AWS. I also build AI agents, RAG systems and chatbots, evaluate LLMs, and automate workflows with n8n, Make, Zapier and GoHighLevel. I've delivered messaging, payment and trading integrations for US and African clients, working remotely from design through to release.
+
+### Experience
+
+#### Full Stack Developer, Abode3 LLC
+
+Remote, part-time, Jan 2022 – Present
+
+- Build and ship the company's products end to end, in Agile/Scrum sprints with code review and testing, collaborating remotely across time zones.
+
+#### Full Stack Developer, Evomicrotech LLC
+
+Remote, part-time, Mar 2021 – Jan 2026
+
+- Built Direct Capture Live (dcl.tandeza.com), a text-to-enter contest and lead-capture platform for live events: eight formats on one engine, over SMS and RCS in the US and WhatsApp in Africa. Go, Vue 3, TypeScript, PostgreSQL.
+- Built responsive, accessible Vue 3 frontends (Tailwind CSS, Vite, Pinia) and RESTful APIs in Go (Gin, chi, Echo, gorilla/mux) with OpenAPI/Swagger, caching strategies, rate limiting and performance tuning.
+- Owned database design and migrations on PostgreSQL, payment and messaging integrations and their webhooks, and an e-commerce apps marketplace on MedusaJS.
+- Deployed with Docker and Kubernetes on AWS (ECS, EKS, SES), with CI/CD on GitHub Actions, Git workflows, automated tests and code review on every change.
+
+#### Founder & CEO, Aultrasoft
+
+Oct 2014 – Present
+
+- Provide technical leadership and client and project management: turn vague briefs into technical plans and working software, and guide and review collaborators while staying hands-on.
+
+Products:
+
+- Built TandTap (tandtap.tandeza.com): NFC and QR cards that open a live page on any phone with no app, built for weak mobile data. Go, Vue 3, Kafka, PostgreSQL.
+- Built BotCrib (botcrib.com), where traders run automated trading bots on the Deriv API and track results live. Python, FastAPI, Vue 3.
+- Did the system design for a 14-service platform launched on Docker: microservices with an event-driven architecture on Apache Kafka (producers and consumers), PostgreSQL, and USSD and WhatsApp channels.
+- Designed and published go-idempotency, an open-source Go library for the IETF Idempotency-Key draft (idempotent processing, Redis and PostgreSQL stores), with Go unit and integration tests, CI on every pull request and technical documentation.
+
+Client work:
+
+- Built the GoFloorsGo website and shop (gofloorsgo.com) for an Atlanta flooring company, and stores and checkouts with Shopify, WooCommerce, Stripe, PayPal, 2Checkout, Whop, crypto payments and subscription billing.
+- Built backends in Laravel and Node.js, GraphQL and gRPC APIs, real-time features with WebSockets and Server-Sent Events (SSE), and OAuth2/JWT API authentication; used RabbitMQ, NATS and Redis Streams for pub/sub, with a transactional outbox and dead-letter queues.
+- Ran Linux infrastructure with Terraform, Nginx, Cloudflare and Bash, monitored with Prometheus, Grafana, Sentry and structured logging.
+- Built AI agents, Retrieval-Augmented Generation (RAG) pipelines and conversational chatbots with the Anthropic Claude API, OpenAI API, LangChain, embeddings, vector databases (pgvector) and local LLMs (Ollama), and self-hosted agents connected to Slack, Gmail, CRM and Notion.
+- Built Model Context Protocol (MCP) servers and AI voice agents (Twilio, ElevenLabs, Vapi, Retell AI); did LLM evaluation and data annotation; use Claude Code and prompt engineering for AI-assisted development.
+- Automated workflows with n8n, Make, Zapier and GoHighLevel, integrating HubSpot, Salesforce, Zoho (CRM, Mail, Calendar), Pipedrive, Airtable, SendGrid, Mailchimp and the Google Sheets, Gmail, Slack, Notion and Calendly APIs.
+- Built Telegram, WhatsApp, Discord and Slack bots, Mattermost integrations, and trading tools on the cTrader Open API, OKX API and TradingView Pine Script.
+- Built React and Next.js frontends, Progressive Web Apps (PWA), Chrome extensions, and cross-platform Flutter apps in Dart for mobile and desktop with Riverpod, Bloc and Firebase push notifications.
+- Used MongoDB, DynamoDB, Supabase, MySQL, MariaDB and SQLite alongside PostgreSQL and Redis, and built scrapers with Playwright, Puppeteer, Chromedp, go-rod, Scrapy and BeautifulSoup.
+
+#### Full Stack Developer, SoccerLessons
+
+Remote, Jun 2024 – Aug 2025
+
+- Built the booking and scheduling platform for soccer training sessions in Go and Vue 3, with online payments.
+
+#### Full Stack Developer, HomeBill
+
+Apr 2022 – Jun 2025
+
+- Built a WhatsApp bill-payment chatbot with Go, Vue 3, the WhatsApp Business Platform (Meta Cloud API) and n8n.
+
+#### Web Developer, Web Studio
+
+2013 – 2014 · 2015 – 2016
+
+- Built responsive PHP and WordPress sites with HTML5, CSS3 and JavaScript, and Android apps for clients.
+
+#### Teacher, Science, Biology and English, Ministry of Primary and Secondary Education
+
+2008 – 2011
+
+### Skills
+
+- Languages: Go (Golang), TypeScript, JavaScript, Python, PHP, Dart, HTML5, CSS3, Bash, TradingView Pine Script
+- Backend & APIs: Go (Gin, chi, Echo, gorilla/mux), Node.js, Laravel, FastAPI, RESTful APIs, gRPC, GraphQL, OpenAPI/Swagger, webhooks, MedusaJS, caching strategies, rate limiting, database design and migrations, performance tuning
+- Real-time: WebSockets, Server-Sent Events (SSE)
+- Security: OAuth2, JWT, API authentication
+- Frontend: Vue 3, React, Next.js, Tailwind CSS, Vite, Pinia, Progressive Web Apps (PWA), WordPress, Chrome extensions
+- Mobile & Desktop: Flutter (cross-platform mobile and desktop), Riverpod, Bloc, Firebase (push notifications), Android
+- AI & LLMs: AI agents, Retrieval-Augmented Generation (RAG), LLM evaluation and data annotation, conversational chatbots, AI voice agents, Model Context Protocol (MCP) servers, Anthropic Claude API, OpenAI API, LangChain, embeddings, vector databases (pgvector), local LLMs (Ollama), prompt engineering, Claude Code, AI-assisted development
+- Workflow Automation & Integrations: n8n, Make, Zapier, GoHighLevel, HubSpot, Salesforce, Zoho (CRM, Mail, Calendar), Pipedrive, Airtable, Google Sheets API, Slack, Gmail and Notion APIs, Calendly API, Telegram, WhatsApp, Discord and Slack bots
+- Voice & Communications: Twilio, ElevenLabs, Vapi, Retell AI, Mattermost, SendGrid, Mailchimp
+- Architecture: system design, microservices, event-driven architecture, Apache Kafka (producers and consumers), RabbitMQ, NATS, Redis Streams, pub/sub, transactional outbox, idempotent processing, dead-letter queues
+- Cloud & DevOps: AWS (ECS, EKS, SES), Docker, Kubernetes, Terraform, CI/CD, GitHub Actions, Git, Linux, Nginx, Cloudflare
+- Observability: Prometheus, Grafana, Sentry, structured logging
+- Databases: PostgreSQL, MySQL, MariaDB, MongoDB, Redis, DynamoDB, SQLite, Supabase
+- Messaging: SMS, RCS, WhatsApp Business Platform (Meta Cloud API), USSD, NFC, QR
+- Payments & Commerce: Stripe, PayPal, 2Checkout, Whop, Shopify, WooCommerce, crypto payments, subscription billing
+- Trading & Algo: Deriv API, cTrader Open API, OKX API, TradingView Pine Script
+- Testing & Web Automation: Go testing (unit and integration), Playwright, Puppeteer, Chromedp, go-rod, Scrapy, BeautifulSoup
+- Open Source: library design, technical documentation
+- Ways of Working: technical leadership, client and project management, code review, Agile/Scrum, remote collaboration across time zones
+
+### Certifications
+
+- Web Software Development Certificate, Cytnet, 2012
+- Web Development Certificate, Zimwebhosting, 2014
+
+### Languages
+
+English (professional), Venda, Ndebele, Shona, Sotho, Zulu
+
+## FAQ
+
+### What does Bismarck Ndou build?
+
+Custom web apps and APIs, cross-platform mobile and desktop apps with Flutter for Android, Windows and Linux, and AI automation such as agents, chat bots and workflows.
+
+### Which technologies do you work with?
+
+Go, PHP (Laravel, CakePHP) and Node.js on the backend, Vue 3, React and Next.js on the frontend, Flutter for mobile and desktop, and Docker, Kubernetes and AWS for infrastructure.
+
+### How can I hire you?
+
+Use the Get in touch button on any page. It lists Fiverr, Contra, LinkedIn and Whop. Message me on whichever you already use.
+
+### Do you work remotely?
+
+Yes, I work remotely with clients and overlap with their working hours for calls.
+
+### Do you maintain apps after launch?
+
+Yes. I can keep looking after what I build: deployments, updates, monitoring with logs and alerts, and bug fixes. We agree what is covered before the work starts.
+
+### What is go-idempotency?
+
+go-idempotency is an open source Idempotency-Key middleware for Go HTTP APIs. It makes requests safe to retry, so a timeout or a double click never charges a customer twice.
+
+## Contact
+
+- GitHub: https://github.com/ndoubismarck
+- Fiverr: https://www.fiverr.com/ndoubismarck
+- Contra: https://contra.com/ndoubismarck
+- LinkedIn: https://www.linkedin.com/in/ndoubismarck
+- Whop: https://whop.com/ndoubismarck

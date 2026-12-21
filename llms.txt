@@ -1,0 +1,25 @@
+# Bismarck Ndou
+
+> Bismarck Ndou is a full-stack developer and AI automation engineer who builds web apps, APIs, mobile and desktop apps, and AI automation.
+
+## Pages
+- [Services](https://ndoubismarck.github.io/services/): Web apps and APIs, mobile and desktop apps, AI automation, scraping and DevOps by Bismarck Ndou.
+- [Products](https://ndoubismarck.github.io/products/): Products by Bismarck Ndou. New products are coming soon.
+- [Portfolio](https://ndoubismarck.github.io/portfolio/): Selected projects by Bismarck Ndou: the problem, what I built and the stack.
+- [Resume](https://ndoubismarck.github.io/resume/): Resume of Bismarck Ndou, full-stack developer and AI automation engineer: experience, skills and certifications.
+
+## Portfolio
+- [TandTap](https://tandtap.tandeza.com/): NFC and QR cards that open a live page on any phone.
+- [Direct Capture Live (DCL)](https://dcl.tandeza.com/): Text-to-win contests, polls and sponsor coupons for live events.
+- [BotCrib](https://botcrib.com): Automated trading bots for Deriv, with live data and per-bot analytics.
+- [go-idempotency](https://ndoubismarck.github.io/go-idempotency/): Idempotency-Key middleware for Go HTTP APIs.
+
+## Contact
+- GitHub: https://github.com/ndoubismarck
+- Fiverr: https://www.fiverr.com/ndoubismarck
+- Contra: https://contra.com/ndoubismarck
+- LinkedIn: https://www.linkedin.com/in/ndoubismarck
+- Whop: https://whop.com/ndoubismarck
+
+## Optional
+- [Full content](https://ndoubismarck.github.io/llms-full.txt)
