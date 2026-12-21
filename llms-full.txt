@@ -41,6 +41,17 @@ Stack: Go, Vue 3, TypeScript, PostgreSQL
 Role: Full-stack developer, Evomicrotech LLC
 Link: https://dcl.tandeza.com/
 
+### GoFloorsGo
+
+Website and online shop for a flooring company.
+
+Problem: A flooring company needed a website and an online shop of its own.
+Built: The company website and online shop, built end to end; A Vue 3 and TypeScript frontend; A Go backend with a PostgreSQL database
+Stack: Go, Vue 3, TypeScript, PostgreSQL
+Role: Full-stack developer
+Year: 2024
+Link: https://gofloorsgo.com/
+
 ### BotCrib
 
 Automated trading bots for Deriv, with live data and per-bot analytics.
@@ -105,7 +116,7 @@ Products:
 
 Client work:
 
-- Built the GoFloorsGo website and shop (gofloorsgo.com) for an Atlanta flooring company, and stores and checkouts with Shopify, WooCommerce, Stripe, PayPal, 2Checkout, Whop, crypto payments and subscription billing.
+- Built the GoFloorsGo website and shop (gofloorsgo.com) for a flooring company, and stores and checkouts with Shopify, WooCommerce, Stripe, PayPal, 2Checkout, Whop, crypto payments and subscription billing.
 - Built backends in Laravel and Node.js, GraphQL and gRPC APIs, real-time features with WebSockets and Server-Sent Events (SSE), and OAuth2/JWT API authentication; used RabbitMQ, NATS and Redis Streams for pub/sub, with a transactional outbox and dead-letter queues.
 - Ran Linux infrastructure with Terraform, Nginx, Cloudflare and Bash, monitored with Prometheus, Grafana, Sentry and structured logging.
 - Built AI agents, Retrieval-Augmented Generation (RAG) pipelines and conversational chatbots with the Anthropic Claude API, OpenAI API, LangChain, embeddings, vector databases (pgvector) and local LLMs (Ollama), and self-hosted agents connected to Slack, Gmail, CRM and Notion.

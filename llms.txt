@@ -11,6 +11,7 @@
 ## Portfolio
 - [TandTap](https://tandtap.tandeza.com/): NFC and QR cards that open a live page on any phone.
 - [Direct Capture Live (DCL)](https://dcl.tandeza.com/): Text-to-win contests, polls and sponsor coupons for live events.
+- [GoFloorsGo](https://gofloorsgo.com/): Website and online shop for a flooring company.
 - [BotCrib](https://botcrib.com): Automated trading bots for Deriv, with live data and per-bot analytics.
 - [go-idempotency](https://ndoubismarck.github.io/go-idempotency/): Idempotency-Key middleware for Go HTTP APIs.
 
