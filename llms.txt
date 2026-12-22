@@ -3,6 +3,7 @@
 > Bismarck Ndou is a full-stack developer and AI automation engineer who builds web apps, APIs, mobile and desktop apps, and AI automation.
 
 ## Pages
+- [About](https://ndoubismarck.github.io/about/): About Bismarck Ndou: a full-stack developer with more than ten years of experience in Go, Vue, Flutter and AI automation, and the tools he works with.
 - [Services](https://ndoubismarck.github.io/services/): Web apps and APIs, mobile and desktop apps, AI automation, scraping and DevOps by Bismarck Ndou.
 - [Products](https://ndoubismarck.github.io/products/): Products by Bismarck Ndou. New products are coming soon.
 - [Portfolio](https://ndoubismarck.github.io/portfolio/): Selected projects by Bismarck Ndou: the problem, what I built and the stack.

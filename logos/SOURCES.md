@@ -22,3 +22,12 @@ Downloaded 2026-12-21. Files are used unmodified (no recolouring, stretching or 
 ## Contra (used: icon only, supplied by the owner)
 - `contra.svg` is the Contra icon mark, pasted by the site owner on Dec 21, 2026, unmodified. `contra-white.svg` is the same file with the fill changed from #14171F to #FFFFFF for dark mode.
 - No public Contra brand or press page was found (contra.com/brand, /press, /press-kit, /media-kit all returned 404), so there are no published usage terms to check. Shown to the left of the plain name "Contra", at a small size, unaltered.
+
+## Technology icons (About page, `public/images/stack/*.svg`)
+Downloaded 2026-12-22 for the tool names listed on the About page. They are shown at 40px next to the plain name of each tool, as a list of what Bismarck works with. Not an endorsement by, or partnership with, any of these products. Each name and logo belongs to its owner.
+- Devicon (MIT licence): https://github.com/devicons/devicon, files from https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/. Used unmodified, except `grpc.svg` (the one-colour `grpc-plain.svg` with `fill="#00B5B2"` added to the root tag so it is not black on the dark theme).
+- Simple Icons (CC0 1.0): https://simpleicons.org, files from https://cdn.simpleicons.org/<slug>[/<hex>]. Where the default colour is too dark for the dark theme, the same file was requested in a mid grey (`808080`) or a lighter brand tone: Ollama, Next.js, MariaDB, MedusaJS, Kafka, Sentry, MCP, ElevenLabs, Notion, TradingView, OKX (808080), n8n (EA4B71), PayPal (0070E0), Linux (FCC624), Make (9B5CFF).
+- Puppeteer, gRPC and Linux use a different source than the first pick because the first file was unreadable on one of the themes.
+
+## GitHub (footer link row)
+- `github.svg` (#181717) and `github-white.svg` (white, for the dark theme): the GitHub mark from Simple Icons (CC0 1.0), https://simpleicons.org/?q=github, downloaded 2026-12-22 from https://cdn.simpleicons.org/github/181717 and /FFFFFF. Shown at 32px next to the plain name "GitHub" in the footer link list, linking to the owner's own profile. The name and mark belong to GitHub, Inc.; see https://github.com/logos for their usage rules (no recolouring beyond black or white, no implied endorsement).

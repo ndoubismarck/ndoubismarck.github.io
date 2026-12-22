@@ -5,6 +5,64 @@
 Website: https://ndoubismarck.github.io/
 Roles: Full-stack developer, AI automation engineer
 
+## About
+
+I'm a full-stack developer with more than ten years of building and running production software across web, mobile and desktop.
+
+I build backends in Go, Laravel, Node.js and Python, frontends in Vue, React and Next.js, and cross-platform apps in Flutter. I design APIs and event-driven microservices with REST, gRPC and Kafka, and ship them on Docker, Kubernetes and AWS.
+
+I also build AI agents, RAG systems and chatbots, evaluate LLMs, and automate workflows with n8n, Make, Zapier and GoHighLevel. I've delivered messaging, payment and trading integrations, working remotely from design through to release.
+
+- Open to freelance projects, contracts and remote roles
+- Happy to collaborate on Go, Vue, Flutter and AI automation projects
+
+## Technologies and tools
+
+### Languages
+
+Go, TypeScript, JavaScript, Python, PHP, Dart, HTML5, CSS3
+Also: Bash, TradingView Pine Script
+
+### Backend and APIs
+
+Gin, Node.js, Laravel, FastAPI, GraphQL, gRPC, Swagger, MedusaJS
+Also: chi, Echo, gorilla/mux, REST, OpenAPI, webhooks, WebSockets, Server-Sent Events, OAuth2, JWT, caching, rate limiting
+
+### Frontend, mobile and desktop
+
+Vue 3, React, Next.js, Tailwind CSS, Vite, Pinia, Flutter, Firebase
+Also: Riverpod, Bloc, Android, Progressive Web Apps (PWA), WordPress, Chrome extensions
+
+### Databases
+
+PostgreSQL, MySQL, MariaDB, MongoDB, Redis, DynamoDB, SQLite, Supabase
+Also: pgvector, database design and migrations
+
+### Cloud, DevOps and architecture
+
+AWS, Docker, Kubernetes, Terraform, GitHub Actions, Git, Linux, Nginx, Kafka, RabbitMQ, NATS, Cloudflare, Prometheus, Grafana, Sentry
+Also: ECS, EKS, SES, CI/CD, microservices, event-driven architecture, Redis Streams, transactional outbox, idempotent processing, dead-letter queues, structured logging
+
+### AI and automation
+
+Claude, LangChain, Ollama, MCP, n8n, Make, Zapier, ElevenLabs
+Also: OpenAI API, AI agents, RAG, embeddings, chatbots, AI voice agents (Vapi, Retell AI), LLM evaluation and annotation, prompt engineering, Claude Code
+
+### Integrations and messaging
+
+WhatsApp, Telegram, Discord, Mattermost, HubSpot, Zoho, Airtable, Notion
+Also: Slack, Twilio, GoHighLevel, Salesforce, Pipedrive, Google Sheets, Gmail, Calendly, SendGrid, Mailchimp, SMS, RCS, USSD, NFC, QR
+
+### Payments, commerce and trading
+
+Stripe, PayPal, Shopify, WooCommerce, TradingView, OKX
+Also: 2Checkout, Whop, crypto payments, subscription billing, Deriv API, cTrader Open API
+
+### Testing and web automation
+
+Playwright, Puppeteer, Scrapy
+Also: Go unit and integration testing, Chromedp, go-rod, BeautifulSoup
+
 ## Services
 
 ### I will fix and deploy your vibe-coded app
@@ -28,7 +86,7 @@ NFC and QR cards that open a live page on any phone.
 Problem: Churches, schools, shops, events and artists wanted to share a page with one tap or scan, on phones with weak mobile data and no app to install.
 Built: NFC and QR cards that open a live page on any phone, with no app to install; Pages built to load on weak mobile data; An owner view of how each card and page is used; Go and Vue 3 on PostgreSQL, with Kafka
 Stack: Go, Vue 3, Kafka, PostgreSQL
-Role: Founder and developer, Aultrasoft
+Role: Full-stack developer, Evomicrotech LLC
 Link: https://tandtap.tandeza.com/
 
 ### Direct Capture Live (DCL)
@@ -100,6 +158,7 @@ Remote, part-time, Mar 2021 – Jan 2026
 - Built responsive, accessible Vue 3 frontends (Tailwind CSS, Vite, Pinia) and RESTful APIs in Go (Gin, chi, Echo, gorilla/mux) with OpenAPI/Swagger, caching strategies, rate limiting and performance tuning.
 - Owned database design and migrations on PostgreSQL, payment and messaging integrations and their webhooks, and an e-commerce apps marketplace on MedusaJS.
 - Deployed with Docker and Kubernetes on AWS (ECS, EKS, SES), with CI/CD on GitHub Actions, Git workflows, automated tests and code review on every change.
+- Built TandTap (tandtap.tandeza.com): NFC and QR cards that open a live page on any phone with no app, built for weak mobile data. Go, Vue 3, Kafka, PostgreSQL.
 
 #### Founder & CEO, Aultrasoft
 
@@ -109,7 +168,6 @@ Oct 2014 – Present
 
 Products:
 
-- Built TandTap (tandtap.tandeza.com): NFC and QR cards that open a live page on any phone with no app, built for weak mobile data. Go, Vue 3, Kafka, PostgreSQL.
 - Built BotCrib (botcrib.com), where traders run automated trading bots on the Deriv API and track results live. Python, FastAPI, Vue 3.
 - Did the system design for a 14-service platform launched on Docker: microservices with an event-driven architecture on Apache Kafka (producers and consumers), PostgreSQL, and USSD and WhatsApp channels.
 - Designed and published go-idempotency, an open-source Go library for the IETF Idempotency-Key draft (idempotent processing, Redis and PostgreSQL stores), with Go unit and integration tests, CI on every pull request and technical documentation.
