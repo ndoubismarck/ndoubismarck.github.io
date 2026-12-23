@@ -5,6 +5,7 @@
 ## Pages
 - [About](https://ndoubismarck.github.io/about/): About Bismarck Ndou: a full-stack developer with more than ten years of experience in Go, Vue, Flutter and AI automation, and the tools he works with.
 - [Services](https://ndoubismarck.github.io/services/): Web apps and APIs, mobile and desktop apps, AI automation, scraping and DevOps by Bismarck Ndou.
+- [I will fix and deploy your vibe-coded app](https://ndoubismarck.github.io/services/fix-vibe-coded-apps/): I will troubleshoot, fix and deploy apps from Lovable, Replit, Claude Code, Codex and other vibe coding tools, with documentation.
 - [Products](https://ndoubismarck.github.io/products/): Products by Bismarck Ndou. New products are coming soon.
 - [Portfolio](https://ndoubismarck.github.io/portfolio/): Selected projects by Bismarck Ndou: the problem, what I built and the stack.
 - [Resume](https://ndoubismarck.github.io/resume/): Resume of Bismarck Ndou, full-stack developer and AI automation engineer: experience, skills and certifications.

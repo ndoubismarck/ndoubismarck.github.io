@@ -67,13 +67,44 @@ Also: Go unit and integration testing, Chromedp, go-rod, BeautifulSoup
 
 ### I will fix and deploy your vibe-coded app
 
-I will troubleshoot, fix and deploy Lovable, Replit, Bolt and Base44 apps that broke, and write the documentation.
+I will troubleshoot, fix and deploy apps from Lovable, Replit, Claude Code, Codex and other vibe coding tools, with documentation.
 
-- Works on apps built with Lovable, Replit, Bolt or Base44
+- Works on apps built with Lovable, Replit, Claude Code, Codex and other vibe coding tools
 - Troubleshooting, fixes and deployment
 - Documentation included
 
-Tools: Lovable, Replit, Bolt, Base44
+What I fix:
+
+- Errors, blank screens, and login or payment problems
+- Open Supabase or Firebase rules and exposed API keys
+- Builds that fail on Vercel, Netlify or your own server
+- Code that breaks every time you change it
+
+Getting found:
+
+- Pages Google can read, including Lovable and React apps
+- Titles, meta tags, sitemap, robots.txt and Google Search Console
+- Schema markup and llms.txt for ChatGPT, Claude and Perplexity
+
+What you get:
+
+- Bugs found, fixed and tested
+- Your app working and deployed to your host
+- Updated code in your GitHub repo, with a note of every change
+- Security check and search setup on the larger packages
+
+How it works:
+
+- Send me the problem and a screenshot
+- I check the code and we agree the scope, price and delivery
+- I fix and test the app and keep you updated
+- You get the code back with a plain note of every change
+
+Apps I work on:
+
+- Lovable, Replit, Claude Code, Codex, Cursor, Windsurf, v0, Bolt, Base44 and Firebase Studio
+
+Tools: Lovable, Replit, Claude Code, Codex, Cursor, Windsurf, v0, Bolt, Base44, Firebase Studio
 
 Link: https://www.fiverr.com/ndoubismarck/troubleshoot-fix-and-deploy-your-vibe-coded-lovable-or-replit-app
 
