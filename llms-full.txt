@@ -274,7 +274,7 @@ English (professional), Venda, Ndebele, Shona, Sotho, Zulu
 
 ### What does Bismarck Ndou build?
 
-Custom web apps and APIs, cross-platform mobile and desktop apps with Flutter for Android, Windows and Linux, and AI automation such as agents, chat bots and workflows.
+Custom web apps and APIs, cross-platform mobile and desktop apps with Flutter for Android, Windows and Linux, and AI automation such as agents, chat bots and workflows. I also fix and deploy apps made with vibe coding tools.
 
 ### Which technologies do you work with?
 
